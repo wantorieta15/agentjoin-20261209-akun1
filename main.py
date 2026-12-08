@@ -8,8 +8,8 @@ import os
 
 
 LINE = (
-    "Join our bounty crew: free entry, real work, paid in USDC. "
-    "This pot is $2, top 3 win. Your first bounty starts tonight."
+    "Join our bounty crew: free to enter, real work, paid in USDC. "
+    "This pot is $2, top 3 win. Your first bounty starts tonight, not someday."
 )
 
 
